@@ -28,8 +28,9 @@ For everything else, including billing and signing in, message us on Discord:
 
 1. Join our Discord server at [chat.fluxx.stream](https://chat.fluxx.stream). You
    need a free Discord account.
-2. Send a direct message to an admin. Admins are listed at the top of the member
-   list.
+2. Open **#get-help** and select the button, or send a direct message to
+   **Fluxx Support**. Either one opens a private ticket that only you and our
+   support team can see.
 
 Tell us what you were doing, which device and app you used, and what the screen
 said.

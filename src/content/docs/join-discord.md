@@ -22,7 +22,11 @@ and where you reach Fluxx support.
 
    ![Discord's approval screen, asking to access your username, avatar and banner, and to join servers for you, with an Authorise button.](../../assets/screenshots/link-discord-approve.webp)
 
-5. In Discord, open **#announcements** and turn on notifications for it: press and
+5. You're back on the dashboard, which says **You're in!**
+
+   ![The Discord panel on the dashboard, saying your Discord account is linked, with Open Discord and Unlink.](../../assets/screenshots/link-discord-done.webp)
+
+6. In Discord, open **#announcements** and turn on notifications for it: press and
    hold the channel, or right-click it on a computer, then choose **Notification
    Settings** and **All Messages**.
 

@@ -6,7 +6,7 @@ questions: ["Why didn't I get a password reset email?", "How long does the reset
 ---
 
 1. Open the [password reset page](https://id.fluxx.stream/if/flow/fluxx-recovery/).
-2. Enter the email address your invoices are sent to and select **Continue**.
+2. Enter the email address we send your account emails to and select **Continue**.
 
    ![The reset page: one field for your email address, and a Continue button.](../../assets/screenshots/reset-password.webp)
 
@@ -14,7 +14,7 @@ questions: ["Why didn't I get a password reset email?", "How long does the reset
    works for 30 minutes.
 4. Enter your new password twice.
 
-The new password works for Silo, the billing dashboard, and Library Manager.
+The new password works for Silo, the dashboard, and Library Manager.
 
 ## If the email doesn't arrive
 

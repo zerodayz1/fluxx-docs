@@ -12,7 +12,7 @@ server, such as audio out of sync, wrong subtitles, or the wrong artwork,
 report an issue. It goes straight to Fluxx support, and you're notified when we
 reply or fix it.
 
-For anything else, such as billing or signing in, see [Get help](/help).
+For anything else, such as signing in, see [Get help](/help).
 
 ## Report an issue
 

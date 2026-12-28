@@ -19,12 +19,18 @@ questions: ["How do I contact support?", "Who do I tell about a broken movie?"]
 | Your progress looks wrong | [Watched status and resume progress](/watch-history) |
 | Notifications don't arrive | [Notifications](/notification-inbox) |
 
+## Members' guides
+
+Guides about your account and service are on
+[members.fluxx.stream](https://members.fluxx.stream). Sign in with your Fluxx login
+to read them.
+
 ## Contact Fluxx support
 
 For a problem with one movie or episode, [report an issue](/issues) from the
 player. We get the details we need with it.
 
-For everything else, including billing and signing in, message us on Discord:
+For everything else, message us on Discord:
 
 1. Join our Discord server at [chat.fluxx.stream](https://chat.fluxx.stream). You
    need a free Discord account.
@@ -36,6 +42,6 @@ Tell us what you were doing, which device and app you used, and what the screen
 said.
 
 :::caution[Keep it private]
-Don't post your email address, invoices, or other account details in a public
+Don't post your email address or other account details in a public
 channel. Never send anyone your password. We never ask for it.
 :::

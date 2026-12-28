@@ -19,7 +19,8 @@ npm run build    # dist/, and fails on broken links
 | Colours and fonts | `src/styles/fluxx.css` |
 | Which Silo pages we carry, and why not the others | `scripts/upstream-pages.json` |
 
-This repository is public. Don't put customer details, internal addresses, or
+This repository is public. Payments and account guides belong on the members' site
+(members.fluxx.stream), not here. Don't put customer details, internal addresses, or
 members-only instructions in it.
 
 ## Keeping up with Silo

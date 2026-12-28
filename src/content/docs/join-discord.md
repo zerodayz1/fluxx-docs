@@ -11,7 +11,7 @@ and where you reach Fluxx support.
 1. Open [chat.fluxx.stream](https://chat.fluxx.stream).
 2. Sign in to Discord, or create a free account, and accept the invitation to our
    server. You land in **#start-here**.
-3. Sign in to the [billing dashboard](https://dashboard.richflix.club/clientarea.php)
+3. Sign in to the [dashboard](https://dashboard.richflix.club/clientarea.php)
    and select **Link Discord**.
 
    ![The Join our Discord panel on the dashboard, with a Link Discord button.](../../assets/screenshots/link-discord-panel.webp)

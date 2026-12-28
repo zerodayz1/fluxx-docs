@@ -8,9 +8,7 @@ description: Choose which events reach you and check browser, mobile, email, or 
 ---
 
 Choose your events and delivery options in the web app under
-**Settings > Notifications**. Browser, mobile, email, and Discord delivery
-work once Fluxx support has
-set them up.
+**Settings > Notifications**.
 
 ## Choose what notifies you
 
@@ -68,9 +66,7 @@ opens an in-app inbox. To find older alerts, use the web inbox.
 
 ### Browser notifications
 
-Open Silo at its HTTPS address. Browsers only allow notifications from secure
-addresses, so an address like `http://192.168.1.10:8090` won't work. Ask Fluxx
-support for the HTTPS address if you don't have it.
+Open [silo.fluxx.stream](https://silo.fluxx.stream).
 
 In **Browser Notifications**, select **Enable** and accept the browser's
 permission prompt. Other browsers and devices you've subscribed are listed in

@@ -2,7 +2,7 @@
 slug: ebooks
 upstream: beta/ebooks.md
 keywords: ["e-book", "e-reader", "read a book", "Kindle", "graphic novels", "comic book reader", "manga reader"]
-questions: ["Can I read ebooks or comics in Silo?", "Does Silo open EPUB, PDF, or CBZ files?", "Why can't I read books on my iPhone?", "How do I add a folder of ebooks to my server?"]
+questions: ["Can I read ebooks or comics in Silo?", "Does Silo open EPUB, PDF, or CBZ files?", "Why can't I read books on my iPhone?"]
 beta: true
 title: Ebooks and comics (Beta)
 description: Read ebooks, comics, and manga in the web app or on Android phones and tablets, and see which formats each reader opens.
@@ -20,6 +20,8 @@ This feature is in Beta and may change or be removed in a future release.
 | Android TV and Roku | No reading libraries or reader |
 
 A book can show up in search on a device that has no reader for it.
+
+
 
 ## Files and reader limits
 
@@ -57,7 +59,7 @@ files. Keep the original files.
 
 ## Downloads and progress
 
-The server decides who can download. On an Android phone or tablet, open
+On an Android phone or tablet, open
 finished downloads from **Downloads**. Original CBR and Kindle downloads may
 need another app, even when the server can convert a streamed copy. External
 readers keep their own reading position and don't update Silo's progress or
@@ -65,3 +67,7 @@ bookmarks.
 
 To continue on another device, use the same Silo profile and open the same
 file.
+
+## Manga and comics
+
+Comic files use the image-page reader.

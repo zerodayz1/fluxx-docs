@@ -25,9 +25,8 @@ clear which change fixed the problem, or which details to report.
 
 If the web player says `This file can't be played`, the file itself is empty,
 corrupt, or cut short, and trying again won't help. On a series page, the web
-app shows **Damaged file** next to an episode like this. Replace the file, then
-scan the library. If someone else runs
-the server, tell them which title it is.
+app shows **Damaged file** next to an episode like this.
+[Report an issue](/issues) so we can replace it.
 
 If Silo converts a title your device should play as it is, check the
 viewer's [quality settings](/preferences#set-playback-quality) first. A
@@ -117,16 +116,13 @@ inside the video file and `.sub` files can only use the delay. See
 
 ## What to include in a report
 
-If only one title is affected, [report an issue](/issues) from the web
-player, so Fluxx support get the playback details with it. To
-report a problem to the Silo developers, include:
+If only one title is affected, [report an issue](/issues) from the web player, so
+we get the playback details with it. Otherwise,
+[contact Fluxx support](/help#contact-fluxx-support) and include:
 
 - The title and the version you chose.
-- The app, app version, and device model, and the server version.
+- The app, app version, and device model.
 - The audio and subtitle tracks you chose, and the quality setting.
 - What happened and when: no picture, no sound, wrong colors, stutter, or an
   error message.
 - For a TV setup: the TV and receiver models and how they are connected.
-
-Report the problem with those details. Don't attach
-the media file.

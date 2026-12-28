@@ -11,6 +11,11 @@ Use the web app to copy your viewing history, resume points, watchlist, and
 favorites from Plex, Jellyfin, or Emby into a Silo profile. Silo imports the
 titles it can match to its own libraries. Each import is a one-time copy.
 
+:::note[Coming from RichFlix on Emby?]
+You don't need this page. We copy your RichFlix Emby history to Silo every
+night. If something is missing after a day, [ask us](/help#contact-fluxx-support).
+:::
+
 ## Connect the source
 
 Open **Settings > History Import** and choose the service.
@@ -54,3 +59,6 @@ Your account can run one import at a time, including imports into its other
 profiles. Starting another while one is queued or running shows "an import
 is already queued or running for this account; wait for it to finish before
 starting another".
+
+For your progress and watched status in Silo, see
+[Watched status and resume progress](/watch-history).

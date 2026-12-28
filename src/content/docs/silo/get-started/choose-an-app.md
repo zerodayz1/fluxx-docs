@@ -7,14 +7,13 @@ title: Choose an app
 description: Pick a Silo app for your screen, then connect to your server.
 ---
 
-If someone has invited you to their Silo server, you need one of these apps
-and the server's address. Fluxx support looks after the
-media; you don't install anything server-side.
+Fluxx runs on Silo, so the app to install is called **Silo**. When it asks for
+a server address, enter `https://silo.fluxx.stream`.
 
 | Your device | What to use |
 | --- | --- |
-| Computer (any browser) | The web app. Open the server address in your browser; there's nothing to install. |
-| Mac | The web app, or the native Mac app (Beta) from the [TestFlight beta](#testflight-beta). |
+| Computer (any browser) | The web app. Open [silo.fluxx.stream](https://silo.fluxx.stream) in your browser; there's nothing to install. |
+| Mac | The web app. |
 | iPhone or iPad | [Silo Media Player on the App Store](https://apps.apple.com/us/app/silo-media-player/id6784878771), or the [TestFlight beta](#testflight-beta) for faster updates. |
 | Apple TV | The same App Store app, installed from the TV's App Store. |
 | Android phone or tablet | [Silo on Google Play](https://play.google.com/store/apps/details?id=org.siloserver.silo) (beta). |
@@ -145,3 +144,11 @@ in the Roku repository has the steps.
 
 - On a computer, phone, or tablet: [Connect and start watching](/connect-and-watch).
 - On a TV: [Sign in on your TV](/tv-sign-in).
+
+## Other apps
+
+Apps made for Emby, Plex, or Jellyfin, such as Infuse, don't connect to Fluxx on
+Silo. Use a Silo app or the web app.
+
+For books, see [Audiobooks](/listen-to-audiobooks) and
+[Ebooks and comics](/ebooks).

@@ -22,8 +22,7 @@ you're watching. To move a show you've caught up on to the front when a new
 episode or season reaches your server, open **Settings > Home Screen** in the
 web app and turn on **Show new episodes first**. Shows you haven't caught up
 on keep their place. A separate **Next Up** row, if you've chosen one, uses
-the same order, and so does **Next Up** in
-Jellyfin-compatible apps. The setting follows your
+the same order. The setting follows your
 profile to every device. Until you change it, it follows your server's
 default, which Fluxx support can turn on.
 
@@ -51,9 +50,7 @@ top genres and favorite directors.
 A new profile starts with rows every profile gets, such as **Highly Rated in
 Your Library** and **Recently Added**, plus **Popular on This Server** once
 people on more than one account have watched the same titles. Rows picked
-from your own history join them as you watch and rate. Those rows need the
-recommendation services. Until Fluxx
-support sets them up, For You shows only the shared rows. If For You is
+from your own history join them as you watch and rate. If For You is
 empty, the libraries you can see don't have any movies or series yet. You can
 still browse libraries and search.
 
@@ -124,10 +121,7 @@ has no trending data or none of the trending titles have a release that week.
 If a release you expect is missing from **All**, look at the active profile,
 library filter, and week. A movie isn't listed until its metadata has a digital
 or disc release date, even if it's already in cinemas. If a release date is
-missing or wrong, ask Fluxx support to
-refresh the title's metadata. For a movie,
-they should update the TMDB plugin
-first, since it supplies the digital and disc dates.
+missing or wrong, [report an issue](/issues) with the title.
 
 ## Change your home rows
 

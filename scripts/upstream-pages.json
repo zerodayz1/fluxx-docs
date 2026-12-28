@@ -1,0 +1,130 @@
+{
+  "comment": "Upstream customer pages we carry, by path under src/content/docs/docs/ in Silo-Server/siloserver.org. Admin pages are left out on purpose. `drop` removes text that doesn't apply to Fluxx on every import: whole sections by heading, paragraphs by how they start.",
+  "pages": [
+    "get-started/choose-an-app.md",
+    "get-started/join-a-server.md",
+    "get-started/tv-sign-in.md",
+    "using-silo/accounts.md",
+    "using-silo/collections.md",
+    "using-silo/downloads.md",
+    "using-silo/find-something.md",
+    "using-silo/home-and-calendar.md",
+    "using-silo/import-watch-history.md",
+    "using-silo/issues.md",
+    "using-silo/missing-subtitles.md",
+    "using-silo/notifications.md",
+    "using-silo/preferences.md",
+    "using-silo/profiles.md",
+    "using-silo/requests.md",
+    "using-silo/saved-titles.md",
+    "using-silo/subtitles.md",
+    "using-silo/tv-remote.md",
+    "using-silo/watch-history.md",
+    "using-silo/watch-movies-and-series.md",
+    "using-silo/your-data.md",
+    "beta/audiobooks.md",
+    "beta/ebooks.md",
+    "beta/watch-sync.md",
+    "beta/watch-together.md",
+    "help/playback-problems.md"
+  ],
+  "ignored": {
+    "index.md": "own home page",
+    "get-started/apps-and-features.mdx": "built from the Silo 1.0 milestone page",
+    "using-silo/jellyfin-apps.md": "Jellyfin compatibility is switched off on Fluxx",
+    "using-silo/watch-state-webhooks.md": "aimed at people running their own tools",
+    "help/index.md": "own help page",
+    "help/privacy.md": "describes the Silo project's services, not Fluxx",
+    "help/report-a-problem.md": "own support page",
+    "help/improve-the-docs.md": "about the Silo repository",
+    "beta/index.md": "list of all beta features, including server ones",
+    "beta/audiobook-libraries.md": "administrators",
+    "beta/audiobookshelf.md": "not offered on Fluxx yet",
+    "beta/catalog-seeds.md": "administrators",
+    "beta/native-macos.md": "beta Mac app; the web app is what we support",
+    "beta/podcasts-and-music.md": "no such libraries on Fluxx",
+    "beta/tailscale.md": "administrators",
+    "beta/tailscale-sign-in.md": "administrators",
+    "beta/timeline-previews.md": "administrators"
+  },
+  "drop": {
+    "using-silo/accounts.md": {
+      "sections": [
+        "## Change your password",
+        "## Connect a sign-in provider",
+        "## Forgot your password?",
+        "## After too many failed sign-ins"
+      ],
+      "paragraphs": [
+        "[Jellyfin-compatible apps]",
+        "To sign out every other device and change",
+        "If you can't sign in, or don't know",
+        "Fluxx support can also sign the device out"
+      ]
+    },
+    "using-silo/profiles.md": {
+      "paragraphs": [
+        "A server administrator can also manage"
+      ]
+    },
+    "using-silo/issues.md": {
+      "paragraphs": [
+        "In the web app, **Issues** appears in the sidebar while",
+        "Some servers also send issues to an outside"
+      ]
+    },
+    "using-silo/import-watch-history.md": {
+      "paragraphs": [
+        "To import for other people in your household"
+      ]
+    },
+    "get-started/choose-an-app.md": {
+      "sections": [
+        "## Other apps"
+      ],
+      "paragraphs": [
+        "The TestFlight beta also has the"
+      ]
+    },
+    "get-started/join-a-server.md": {
+      "sections": [
+        "## Accept your invitation",
+        "## Sign in"
+      ],
+      "paragraphs": [
+        "You need an account on the server"
+      ]
+    },
+    "get-started/tv-sign-in.md": {
+      "sections": [
+        "## Use a password instead"
+      ],
+      "paragraphs": [
+        "The QR code opens the server's public address"
+      ]
+    },
+    "beta/ebooks.md": {
+      "sections": [
+        "## Create an ebook library",
+        "## Manga and comics"
+      ]
+    },
+    "beta/audiobooks.md": {
+      "paragraphs": [
+        "For a dedicated listening app"
+      ]
+    },
+    "beta/watch-sync.md": {
+      "sections": [
+        "## Prepare the server"
+      ]
+    },
+    "help/playback-problems.md": {
+      "paragraphs": [
+        "If you run the server, check",
+        "If you run the server and several",
+        "If a title won't start and isn't marked"
+      ]
+    }
+  }
+}

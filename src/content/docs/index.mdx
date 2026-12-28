@@ -1,0 +1,38 @@
+---
+title: Home
+description: Sign in to Fluxx, set up your phone and TV, and get help.
+template: splash
+hero:
+  title: Welcome to Fluxx
+  tagline: Join our Discord, sign in, and start watching.
+  actions:
+    - text: Join our Discord
+      link: /join-discord
+      icon: discord
+    - text: How to sign in
+      link: /sign-in
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Start here
+
+<CardGrid>
+  <LinkCard title="1. Join our Discord" description="Announcements, changes, and support." href="/join-discord" />
+  <LinkCard title="2. Sign in" description="One login for watching, books, and billing." href="/sign-in" />
+  <LinkCard title="3. Get the app" description="iPhone, iPad, Apple TV, Android, Android TV, and Roku." href="/choose-an-app" />
+  <LinkCard title="4. Start watching" description="Choose a profile and play your first title." href="/connect-and-watch" />
+</CardGrid>
+
+## Popular guides
+
+<CardGrid>
+  <LinkCard title="Sign in on your TV" href="/tv-sign-in" />
+  <LinkCard title="Request a movie or series" href="/requests" />
+  <LinkCard title="Fix playback problems" href="/playback-problems" />
+  <LinkCard title="Profiles and PINs" href="/profiles" />
+  <LinkCard title="Download for offline" href="/downloads" />
+  <LinkCard title="Forgot your password?" href="/forgot-password" />
+  <LinkCard title="Get help" href="/help" />
+</CardGrid>

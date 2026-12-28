@@ -1,0 +1,26 @@
+{
+  "name": "fluxx-docs",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.4",
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource/exo-2": "^6.0.1",
+    "astro": "^7.5.3",
+    "sharp": "^0.35.6",
+    "starlight-links-validator": "^0.27.2"
+  },
+  "overrides": {
+    "css-what": "8.1.0"
+  }
+}

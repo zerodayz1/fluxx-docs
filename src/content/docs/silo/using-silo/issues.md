@@ -9,15 +9,17 @@ description: Tell Fluxx support about a problem with a movie or episode, and fol
 
 If something is wrong with a movie, series, season, or episode on your
 server, such as audio out of sync, wrong subtitles, or the wrong artwork,
-report an issue. Fluxx support see it in their queue, and
-you're notified when they reply or fix it.
+report an issue. It goes straight to Fluxx support, and you're notified when we
+reply or fix it.
+
+For anything else, such as billing or signing in, see [Get help](/help).
 
 ## Report an issue
 
 Report from the player if you can: while a movie or episode is playing, open
 the player's **More** menu and choose **Report an issue**. The report then
 includes the version you're watching, the time you were at, and how it was
-playing, which helps the administrators find the problem. Otherwise, open the
+playing, which helps us find the problem. Otherwise, open the
 title's page, open its **More** menu (⋮), and choose **Report an Issue**.
 
 1. Under **What's wrong?**, choose what the problem is:
@@ -52,29 +54,26 @@ when other people report the same problem.
 
 Open **Issues** from the sidebar to see the issues you reported, newest
 first. Filter them by **Open**, **Resolved**, or **Dismissed**. Open one to
-see what you said and its **Updates**: replies from the administrators and
-status changes. A note they added when they closed the issue shows as **Admin
+see what you said and its **Updates**: replies from Fluxx support and
+status changes. A note we added when we closed the issue shows as **Admin
 note**.
 
-- To tell the administrators more, write under **Add a comment** and select
+- To tell us more, write under **Add a comment** and select
   **Send comment**.
 - If the problem is gone, select **It's fixed for me**. If nobody else
-  reported the same problem, this resolves the issue. Otherwise the
-  administrators are told it works for you.
+  reported the same problem, this resolves the issue. Otherwise we're
+  told it works for you.
 - If a resolved or dismissed problem comes back, select **Reopen**.
 - To take a report back, select **Withdraw issue**. This deletes your report
-  and your comments from the server. Anything already sent to an outside
-  issue tracker stays there.
+  and your comments from the server.
 
 If you can no longer open the title, for example because it left the
 library, the issue shows only its category, status, and dates.
 
 ## Get notified
 
-Silo notifies you when an administrator replies to you, and when your issue
-is resolved or dismissed, whether that happened in Silo or in their issue
-tracker. If the server passes on messages from its issue tracker, those show
-as replies from the administrators.
+Silo notifies you when we reply to you, and when your issue is resolved or
+dismissed.
 
 These notices arrive the same way as your other
 [notifications](/notification-inbox) and need **Enable notifications**

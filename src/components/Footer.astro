@@ -1,0 +1,22 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import upstream from '../data/upstream.json';
+
+const from = Astro.locals.starlightRoute.entry.data.upstream;
+const original = `${upstream.repository}/blob/${upstream.commit}/src/content/docs/docs/${from}`;
+---
+
+<Default />
+<div class="fluxx-credit" data-pagefind-ignore>
+  {from && <p>Adapted for Fluxx from the <a href={original}>Silo documentation</a> ({upstream.date}), © its contributors.</p>}
+  <p>
+    Fluxx runs on <a href="https://siloserver.org">Silo</a> and isn't affiliated with or endorsed by Silo Media L.L.C.
+    These pages are licensed under the <a href="/LICENSE.txt">AGPL-3.0</a>; <a href="https://github.com/zerodayz1/fluxx-docs">get the source</a>.
+  </p>
+</div>
+
+<style>
+  .fluxx-credit { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--sl-color-hairline); font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); }
+  .fluxx-credit p { margin: 0 0 .5rem; }
+  .fluxx-credit a { color: inherit; }
+</style>

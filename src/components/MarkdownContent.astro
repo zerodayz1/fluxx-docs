@@ -1,0 +1,12 @@
+---
+import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+
+// Words and questions people search for that the page itself doesn't use. Hidden, search only.
+const { keywords, questions } = Astro.locals.starlightRoute.entry.data;
+---
+
+<Default>
+  {keywords?.length ? <div hidden data-pagefind-weight="8">{keywords.join(', ')}</div> : null}
+  {questions?.length ? <div hidden data-pagefind-weight="1">{questions.join(' ')}</div> : null}
+  <slot />
+</Default>

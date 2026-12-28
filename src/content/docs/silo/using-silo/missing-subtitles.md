@@ -9,9 +9,7 @@ description: Search online for subtitles, upload a subtitle file, or create subt
 
 If a title doesn't have the subtitles you want, you can search for them
 online, upload your own file in the web app, or have AI translate or
-transcribe them. Online search and AI appear only when Fluxx
-support has set them up (see subtitle providers
-and AI services).
+transcribe them.
 
 Subtitles you add are saved with the video file, so anyone else on the server
 who can watch the title can use them too.
@@ -87,7 +85,6 @@ fresh translation, ask Fluxx support to delete the AI track
 first.
 
 If a job fails, the message says why. When it says to ask a server
-administrator, a setting on the server needs fixing, so pass the message on
-to Fluxx support. Most other messages say what you can do
+administrator, pass the message on to [Fluxx support](/help#contact-fluxx-support). Most other messages say what you can do
 yourself, such as
 `The AI provider is unavailable right now. Try again later.`

@@ -13,10 +13,10 @@ access set by Fluxx support applies to every profile.
 
 The **primary profile** is the first profile on the account. Only the primary
 profile can add, edit, and delete profiles, set parental controls, and change
-the account password. That applies to a server administrator's account too:
-its other profiles, including a kids profile, can't manage profiles. If the
-primary profile has a PIN, Silo asks for it before you manage profiles. The
+the account settings. If the primary profile has a PIN, Silo asks for it before you manage profiles. The
 primary profile can't be deleted.
+
+Fluxx accounts can have up to five profiles.
 
 ## Switch profiles
 
@@ -99,7 +99,7 @@ initials, select the chosen picture again.
 - On iPhone and iPad, on **New Profile**, tap the picture at the top and
   choose a group from **Style**. To go back to initials, tap
   **Use Initials**.
-- On Apple TV and in the Mac app, they're under
+- On Apple TV, they're under
   **Avatar** on **New Profile**.
 - On Android phones, tablets, and TVs, they're under **Avatar** when you add
   or edit a profile.
@@ -107,9 +107,7 @@ initials, select the chosen picture again.
   to a picture, and press OK.
 
 In the web app, you can upload your own image under **Custom upload**
-instead. If the form says `Custom uploads are unavailable`, the server stores
-artwork in S3 and has no
-private bucket for uploads.
+instead.
 
 Once your server is updated, a profile that had a picture from an earlier
 version of Silo shows one of the farm animals, the same one on every device.
@@ -119,9 +117,7 @@ Uploaded images stay as they are.
 
 Ask whoever manages the household's profiles to set a new PIN or remove it in
 the web app or an Android app. If the forgotten PIN is the primary profile's,
-ask Fluxx support to use **Change PIN** or **Remove PIN** on the
-account's **Profiles** tab in **Admin > Users**. For an administrator's
-account, ask the server owner. Setting a new PIN or removing it also ends a
+[ask Fluxx support](/help#contact-fluxx-support) to reset it. Setting a new PIN or removing it also ends a
 lock after too many wrong PINs, so nobody has to wait out the five minutes.
 Don't delete the profile to get around the PIN: deleting it also removes its
 watch history and preferences.
@@ -180,15 +176,12 @@ setting can leave few titles visible at first, and a newly added age can hide
 a title that exceeds your limit.
 
 Titles with no content rating are a separate case: the server's settings
-decide whether they appear under a content-rating limit. See
-account access and profile restrictions.
+decide whether they appear under a content-rating limit.
 
 ### Hide titles with tags
 
-To keep particular titles away from a profile whatever their rating,
-tag them, such as `scary`, then hide the
-tag. Tagging needs a server administrator or an account with
-**Metadata Curation**.
+You can hide every title with a particular tag from a profile, whatever its
+rating. Only Fluxx support can add tags to titles.
 
 1. In the web app, from the primary profile, open **Settings > Profiles** and
    select **Edit** on the profile.

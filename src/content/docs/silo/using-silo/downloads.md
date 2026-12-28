@@ -63,9 +63,7 @@ original file instead of a converted copy.
 
 If the list shows only **Original**, your account can't create converted
 downloads or the server doesn't convert video. A 4K title can be saved at a
-smaller quality only when the server allows 4K
-transcoding; otherwise, choose
-**Original**.
+smaller quality only when the server allows it; otherwise, choose **Original**.
 
 On iPhone and iPad, the quality you pick for a season or **All Episodes**
 applies to every episode. Episodes the server can't convert to that quality are
@@ -109,4 +107,4 @@ original file, so you need a video player that can open its format.
 
 ## When a download is limited
 
-Your administrator can limit downloads. Your account's download speed is shared by all of your downloads and profiles. If you've reached your account's limit, remove a download you no longer need or try again later.
+Each account can start 200 downloads in 24 hours. Your account's download speed is shared by all of your downloads and profiles. If you've reached your account's limit, remove a download you no longer need or try again later.

@@ -7,10 +7,8 @@ title: Request a movie or series
 description: Request a missing title and follow its progress.
 ---
 
-If a movie or series isn't on the server, you can ask for it with a request.
-**Requests** appears only when the server has requests turned on and your
-account is allowed to use them. Fluxx support sets this up in
-Manage requests.
+If a movie or series isn't on Fluxx, you can ask for it with a request. Most
+requests are approved automatically. You can make 10 requests every 7 days.
 
 ## Make a request
 

@@ -2,22 +2,24 @@
 slug: watch-sync
 upstream: beta/watch-sync.md
 keywords: ["tracking service", "track what I watch", "watched status sync", "two-way sync", "external watchlist", "rate movies"]
-questions: ["How do I sync my watch history with Simkl?", "Can Silo update my MDBList watchlist?", "Why does my Simkl connection keep showing an error?", "Can Silo report what I'm watching to Simkl?"]
+questions: ["How do I sync my watch history with Simkl?", "Why does my Simkl connection keep showing an error?", "Can Silo report what I'm watching to Simkl?"]
 beta: true
-title: Sync with Simkl or MDBList (Beta)
-description: Connect a profile to Simkl, MDBList, or an installed watch-provider plugin.
+title: Sync with Simkl (Beta)
+description: Connect a profile to your Simkl account.
 ---
 
 :::caution[Beta]
 This feature is in Beta and may change or be removed in a future release.
 :::
 
-Connect a Silo profile to a Simkl or MDBList account. Silo can then
+Connect a Silo profile to your Simkl account. Silo can then
 import watched history and resume points, send your watched changes, and
-report what you're playing. Watch-provider plugins can add other services.
+report what you're playing.
 
 You set this up in the web app. History and progress it imports appear in
 every Silo app signed in to the same profile.
+
+
 
 ## Connect your profile
 
@@ -25,8 +27,7 @@ every Silo app signed in to the same profile.
 2. Open **Settings > Watch Providers**.
 3. Select **Connect** for the provider.
 4. Sign in the way the provider asks. For a device code, select **Copy code**,
-   open the provider's activation page, and paste it there. For MDBList,
-   enter your API key.
+   open the provider's activation page, and paste it there.
 5. Select **Settings** on the provider's card to show its options, then
    choose which of the options below to turn on. The options start hidden
    each time you open the page.
@@ -36,8 +37,7 @@ their own profiles.
 
 ## Choose what syncs
 
-The options shown depend on what the provider supports. A provider's plugin
-can add options of its own, which appear in the same list.
+The options shown depend on what the provider supports.
 
 | Option | Effect |
 | --- | --- |
@@ -73,5 +73,4 @@ sync. Select **Disconnect**, then **Connect** again.
 already synced in either direction.
 
 To move history from Plex, Jellyfin, or Emby, use
-[watch-history import](/import-watch-history). For incoming Plex or
-Jellyfin events, see watch-state webhooks.
+[watch-history import](/import-watch-history).

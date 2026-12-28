@@ -88,9 +88,7 @@ profile is limited to 1080p.
 ## When something is missing
 
 Look at the selected server, profile, library, and filters first. If the
-title still isn't there, or its details are wrong, tell Fluxx
-support. Include the title, year, and library. They can check
-library scanning and access or
-metadata matching.
+title still isn't there, [request it](/requests). If its details are wrong,
+[report an issue](/issues).
 
 For less specific browsing, try [Home, For You, and Calendar](/home-and-calendar).

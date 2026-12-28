@@ -1,0 +1,62 @@
+name: Silo docs
+# Checks Silo's documentation every day and opens a pull request when a page we
+# carry has changed. Nothing reaches the live site until that is merged.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: silo-docs
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Silo-Server/siloserver.org
+          path: .silo
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      - name: Import and merge
+        id: sync
+        env:
+          ASTRO_TELEMETRY_DISABLED: "1"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git branch upstream origin/upstream
+          scripts/sync-upstream.sh .silo
+      - name: Push and open the pull request
+        if: steps.sync.outputs.result != 'none'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ steps.sync.outputs.result }}
+          SUMMARY: ${{ steps.sync.outputs.summary }}
+        run: |
+          git push origin upstream
+          case $RESULT in
+            conflict) head=upstream; title="Silo docs changed: needs merging by hand"
+              note="Silo changed text that we changed too. Merge \`upstream\` into \`main\` by hand." ;;
+            broken) head=sync/upstream; title="Silo docs changed: the site doesn't build"
+              note="It merged cleanly but the build failed. See the log of this run." ;;
+            *) head=sync/upstream; title="Silo docs changed"
+              note="It merged cleanly and the site builds. Read the changes, then use **Create a merge commit** (never squash)." ;;
+          esac
+          if [ "$head" = sync/upstream ]; then git push --force origin sync/upstream; fi
+          printf '%s\n\n%s\n\n[Run log](%s)\n' "$note" "$SUMMARY" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > body.md
+          other=$([ "$head" = upstream ] && echo sync/upstream || echo upstream)
+          old=$(gh pr list --base main --head "$other" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$old" ]; then gh pr close "$old" --comment "Replaced by a newer check."; fi
+          open=$(gh pr list --base main --head "$head" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then gh pr edit "$open" --title "$title" --body-file body.md
+          else gh pr create --base main --head "$head" --title "$title" --body-file body.md; fi

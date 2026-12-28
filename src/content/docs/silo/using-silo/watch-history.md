@@ -15,9 +15,7 @@ keep their own progress.
 
 Open an unfinished item from **Continue Watching**, or open its page and
 select **Play** or **Resume**. Silo saves your place and adds the title to
-**Continue Watching** once you've played 5% of it. Fluxx
-support can change the 5%, or set a time into playback instead, such as
-1 minute.
+**Continue Watching** once you've played 5% of it.
 **Continue Watching** also shows the next episode of each series you're
 watching. To give those episodes their own
 **Next Up** row, open **Settings > Home Screen** in the web app and set
@@ -53,8 +51,6 @@ Open the card's menu and choose **Remove from Continue Watching** or
 - In the web app, point at the card and open its menu (⋮). On a
   touchscreen, touch and hold the card instead.
 - On iPhone, iPad, and Android phones and tablets, touch and hold the card.
-- In the native Mac app, Control-click or right-click
-  the card.
 - On Apple TV and Android TV, focus the card, then press and hold Select.
 - On Roku, focus the card and press the **\*** (Options) button.
 
@@ -75,8 +71,7 @@ the title again to bring it back.
 ## Automatic watched status
 
 Silo marks a movie or episode watched on its own when you play past 90% of
-it. Fluxx support can change the 90%. If the version you're
-playing has a credits marker, reaching the end credits counts
+it. If the version you're playing has a credits marker, reaching the end credits counts
 too. A watched title leaves **Continue Watching**. For a series, the next
 episode takes its place if there is one, or appears in **Next Up** if you use
 that row.
@@ -105,7 +100,7 @@ seeking. A device used offline sends its progress once it reconnects.
 
 Playing the same title on two devices at once can make the position jump,
 because both send updates. If the wrong position keeps coming back,
-report the problem with the devices, title,
+[contact Fluxx support](/help#contact-fluxx-support) with the devices, title,
 profile, and approximate time.
 
 To bring in history from Plex, Jellyfin, or Emby, see

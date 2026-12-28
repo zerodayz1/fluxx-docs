@@ -49,12 +49,30 @@ sign-in screen, **Use a different server**, **Change server**, or **Use another
 server** does the same. Each server has its own accounts and profiles, so sign
 in with the details for that server.
 
+## Change your password
+
+Your password belongs to your Fluxx login, not to Silo. See
+[Change your password](/sign-in-security#change-your-password).
+
+Changing it doesn't sign out apps and TVs that are already signed in. To do
+that, [sign them out](#see-where-youre-signed-in) one by one.
+
+
+
+## Forgot your password?
+
+[Reset your Fluxx password](/forgot-password).
+
 ## Lost or stolen device
 
 In the web app, open **Settings > Signed-in sessions** and choose **Sign out**
 on the lost device's row (see
 [See where you're signed in](#see-where-youre-signed-in)). Your other devices
 stay signed in, and the password stays the same.
+
+If you can't sign in yourself, [contact Fluxx support](/help#contact-fluxx-support);
+we can sign the device out for you. If the device had your password saved,
+[change your password](/sign-in-security#change-your-password) too.
 
 **Forget** in **Settings > Your Devices** only removes that device's saved
 settings; it doesn't sign the device out. Use **Settings > Signed-in

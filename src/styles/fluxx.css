@@ -1,0 +1,37 @@
+/* Fluxx palette: Primary Purple #8A2BE2, Accent Violet #B15CFF, Electric Blue #2563FF,
+   Cyan #00D4FF, Deep Space #0B0F1A, Soft Light #F2F2F7. Purple is a fill; on dark
+   backgrounds text uses the lighter violets, which pass WCAG AA. */
+:root {
+  --sl-font: "Inter Variable";
+  --sl-color-accent-low: #26124a;
+  --sl-color-accent: #8a2be2;
+  --sl-color-accent-high: #d3b0ff;
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #f2f2f7;
+  --sl-color-gray-2: #c6c8d6;
+  --sl-color-gray-3: #9497ab;
+  --sl-color-gray-4: #555a72;
+  --sl-color-gray-5: #2b3147;
+  --sl-color-gray-6: #161b2b;
+  --sl-color-black: #0b0f1a;
+  --sl-content-width: 46rem;
+}
+:root[data-theme="light"] {
+  --sl-color-accent-low: #eadcfb;
+  --sl-color-accent: #7a22cc;
+  --sl-color-accent-high: #3d1068;
+  --sl-color-white: #0b0f1a;
+  --sl-color-gray-1: #1b2033;
+  --sl-color-gray-2: #333950;
+  --sl-color-gray-3: #555b74;
+  --sl-color-gray-4: #888da3;
+  --sl-color-gray-5: #c2c5d3;
+  --sl-color-gray-6: #ececf3;
+  --sl-color-gray-7: #f6f6fa;
+  --sl-color-black: #ffffff;
+}
+h1, h2, h3, .hero h1 { font-family: "Exo 2", var(--sl-font), sans-serif; font-weight: 700; }
+.site-title img { height: 1.9rem; }
+.page > header.header, header.header { border-bottom: 1px solid transparent; border-image: linear-gradient(90deg, #8a2be2, #2563ff 55%, #00d4ff) 1; }
+.sl-link-button.primary { background: #8a2be2; border-color: #8a2be2; color: #fff; }
+.sl-markdown-content img:not([class*="hero"]) { border-radius: .6rem; border: 1px solid var(--sl-color-hairline); }

@@ -1,0 +1,30 @@
+---
+title: Join our Discord
+description: Get announcements, news about changes, and help from Fluxx support.
+keywords: ["Discord", "chat", "announcements", "news", "outage", "status", "community", "contact"]
+questions: ["Where do I hear about changes and outages?", "How do I join the Discord server?", "Do I need Discord?"]
+---
+
+Do this first. Discord is where we announce changes, planned work, and problems,
+and where you reach Fluxx support.
+
+1. Open [chat.fluxx.stream](https://chat.fluxx.stream).
+2. Sign in to Discord, or create a free account, and accept the invitation to our
+   server.
+3. Open **#announcements** and turn on notifications for it: press and hold the
+   channel, or right-click it on a computer, then choose **Notification Settings**
+   and **All Messages**.
+
+Discord works in a browser, and there are apps for phones and computers at
+[discord.com/download](https://discord.com/download).
+
+## Get help on Discord
+
+Send us a direct message instead of posting account details in a channel. See
+[Contact Fluxx support](/help#contact-fluxx-support).
+
+We never ask for your password, on Discord or anywhere else.
+
+## Next
+
+[Sign in to Fluxx](/sign-in).

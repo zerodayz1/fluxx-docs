@@ -81,7 +81,7 @@ can connect.
 | Client | Offline audiobook access |
 | --- | --- |
 | Android phone and tablet | Open the book's detail page and select **Download**. A downloadable audio file and download permission are required. |
-| iPhone and iPad | Use an Audiobookshelf-compatible app that supports offline listening. Silo's audiobook detail page has no download action. |
+| iPhone and iPad | Stream from the server; there is no download action. |
 | Apple TV and Android TV | Stream from the server; there is no offline audiobook library. |
 | Web | No offline audiobook library. |
 

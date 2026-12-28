@@ -4,12 +4,12 @@ upstream: get-started/tv-sign-in.md
 keywords: ["log in on TV", "TV code", "Apple TV sign in", "Android TV sign in", "Roku sign in", "QR code"]
 questions: ["How do I log in on the TV without typing my password?", "Where do I enter the code shown on my TV?", "What do I do if the TV code expired?", "Why doesn't my phone offer to set up the TV?"]
 title: Sign in on your TV
-description: Use a nearby signed-in phone, a browser code, or your password to set up Silo on a TV.
+description: Use a nearby signed-in phone or a browser code to set up Silo on a TV.
 ---
 
 Open Silo on your Apple TV, Android TV, or Roku. The easiest way to set it up
 is with a phone or tablet that's already signed in to Silo. You can also scan a
-code or type your password with the remote.
+code with your phone's camera. You never type your password on the TV.
 
 ## Use a nearby phone or tablet
 
@@ -33,26 +33,24 @@ the devices apart. Use one of the methods below instead.
 
 ## Scan the TV's code
 
-First connect the TV to your server. On Apple TV and Android TV, select your
-server under **No phone nearby?**, or select **Enter server address**, type the
-address, including any port number, and select **Connect**. On Roku, select
-your server under **Found nearby**, or type the address in the field that's
-already open and select **Connect**. On Apple TV and Roku, **Advanced options** lets you set the
-protocol and port separately. If the TV asks **Connect without encryption?**,
-continue only if you trust the address and it's on your home network.
+First connect the TV to Fluxx. On Apple TV and Android TV, select **Enter server
+address**, type `https://silo.fluxx.stream`, and select **Connect**. On Roku,
+type the address in the field that's already open and select **Connect**.
 
 Apple TV and Android TV then show a sign-in screen with a QR code. On Roku, the
 password form opens first when the server allows passwords; select **Use your
 phone instead** to show the QR code.
 
 1. Scan the QR code with your phone's camera and open the link.
-2. Sign in to the server if asked, with your password or the
-   **Sign in with** button.
+2. If asked, select **Sign in with RichFlix Dashboard** and sign in.
 3. Check that the code on the page matches the TV, then select
    **Approve sign-in**.
 4. On the TV, choose a profile.
 
-You can also open the server's `/activate` page in any browser and type the
-code shown on the TV. It's eight digits, shown in two groups of four, and lasts
+You can also open [silo.fluxx.stream/activate](https://silo.fluxx.stream/activate)
+in any browser and type the code shown on the TV. It's eight digits, shown in two groups of four, and lasts
 15 minutes. If the code has expired, start sign-in again on the TV. Only
 approve a request you started yourself.
+
+Once the TV is set up, you can [control it from your phone or
+tablet](/tv-remote).

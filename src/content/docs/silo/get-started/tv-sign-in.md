@@ -42,7 +42,7 @@ password form opens first when the server allows passwords; select **Use your
 phone instead** to show the QR code.
 
 1. Scan the QR code with your phone's camera and open the link.
-2. If asked, select **Sign in with RichFlix Dashboard** and sign in.
+2. If asked, select **Sign in with Fluxx** and sign in.
 3. Check that the code on the page matches the TV, then select
    **Approve sign-in**.
 4. On the TV, choose a profile.

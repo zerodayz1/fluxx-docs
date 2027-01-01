@@ -15,7 +15,7 @@ You need your Fluxx login. If you haven't used it yet, start with
 ### In a browser
 
 1. Open [silo.fluxx.stream](https://silo.fluxx.stream).
-2. Select **Sign in with RichFlix Dashboard** and sign in on the Fluxx page it
+2. Select **Sign in with Fluxx** and sign in on the Fluxx page it
    opens.
 3. On **Who's watching?**, choose your profile and enter its PIN if asked.
 
@@ -23,7 +23,7 @@ You need your Fluxx login. If you haven't used it yet, start with
 
 1. Open Silo, enter `https://silo.fluxx.stream` as the server address, and
    select **Continue**.
-2. Select **Sign in with RichFlix Dashboard**. Silo opens the Fluxx sign-in
+2. Select **Sign in with Fluxx**. Silo opens the Fluxx sign-in
    page in your browser and returns to the app when you're done.
 3. On **Who's watching?**, choose your profile and enter its PIN if asked.
    Silo opens on Home.

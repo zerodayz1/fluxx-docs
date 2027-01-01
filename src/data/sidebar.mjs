@@ -3,7 +3,7 @@ const page = slug => ({ slug });
 const group = (label, slugs, collapsed = true) => ({ label, collapsed, items: slugs.map(page) });
 
 export const sidebar = [
-  group("Get started", ["join-discord", "sign-in", "choose-an-app", "connect-and-watch", "tv-sign-in"], false),
+  group("Get started", ["what-is-silo", "join-discord", "sign-in", "choose-an-app", "connect-and-watch", "tv-sign-in"], false),
   group("Your Fluxx login", ["forgot-password", "sign-in-security"], false),
   group("Watch", ["watch-movies-and-series", "subtitles", "missing-subtitles", "tv-remote", "downloads", "watch-together"]),
   group("Find and organize", ["home-and-calendar", "find-something", "saved-titles", "collections", "requests"]),

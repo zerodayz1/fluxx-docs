@@ -35,3 +35,35 @@ h1, h2, h3, .hero h1 { font-family: "Exo 2", var(--sl-font), sans-serif; font-we
 .page > header.header, header.header { border-bottom: 1px solid transparent; border-image: linear-gradient(90deg, #8a2be2, #2563ff 55%, #00d4ff) 1; }
 .sl-link-button.primary { background: #8a2be2; border-color: #8a2be2; color: #fff; }
 .sl-markdown-content img:not([class*="hero"]) { border-radius: .6rem; border: 1px solid var(--sl-color-hairline); }
+
+/* What is Silo?: the "Who's watching?" box. The row is decoration; the text says the same. */
+.whos-watching {
+  margin-block: 2rem;
+  padding: 1.5rem;
+  border: 1px solid var(--sl-color-accent);
+  border-radius: 0.75rem;
+  background: var(--sl-color-accent-low);
+}
+.whos-watching :is(h3, .sl-heading-wrapper) { margin-top: 0 !important; }
+.whos-watching-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.25rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+}
+.sl-markdown-content .whos-watching-row li { margin: 0; width: 5rem; text-align: center; font-size: var(--sl-text-sm); color: var(--sl-color-white); }
+.whos-watching-row span {
+  display: grid;
+  place-items: center;
+  width: 5rem;
+  height: 5rem;
+  margin-bottom: 0.4rem;
+  border-radius: 0.5rem;
+  background: var(--tile, transparent);
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.whos-watching-row .add { border: 2px dashed var(--sl-color-gray-3); color: var(--sl-color-gray-2); font-weight: 400; }

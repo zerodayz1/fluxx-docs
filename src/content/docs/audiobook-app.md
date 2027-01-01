@@ -39,6 +39,23 @@ You're back in AudioBooth, and your audiobooks appear.
   on in another, or in Silo.
 - You can be signed in on five devices. Signing in on a sixth signs out the oldest.
 
+## Sign in again
+
+If AudioBooth stops loading your books, it may need you to sign in again. You don't have
+to remove anything.
+
+1. On AudioBooth's **Home** screen, select the name at the top left (**Audiobooks** or
+   **Server**), then **Server Details**.
+2. Under **Account** it says **Authentication Required**. Select **Re-authenticate**.
+
+   ![The Account part of AudioBooth's Server screen, saying Authentication Required, with Re-authenticate below it.](../../assets/screenshots/audiobooth-sign-in-again.webp)
+
+3. Choose **OIDC (SSO)**, select **Login with SSO**, then **Continue** and **Connect**, as
+   you did the first time.
+
+If it still doesn't load, check on the dashboard that your **RichFlix** service is
+**Active**.
+
 ## Sign out a lost phone
 
 1. Sign in to the [dashboard](https://dashboard.richflix.club/clientarea.php) and open
@@ -53,8 +70,7 @@ This signs out every audiobook app on all your devices. Silo itself isn't affect
   `https://books.fluxx.stream`, with nothing after it.
 - **"Start again in the app":** the sign-in page was open too long or was opened
   on its own. Close it and sign in from the app again.
-- **It worked before and now it doesn't:** you may have signed out all apps, or your
-  service isn't active. Once it's active, sign in from the app again.
+- **It worked before and now it doesn't:** [sign in again](#sign-in-again).
 - **We can't find your Silo account, or you're still stuck:**
   [contact Fluxx support](/help#contact-fluxx-support).
 

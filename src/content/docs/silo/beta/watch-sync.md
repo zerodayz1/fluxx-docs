@@ -16,6 +16,8 @@ Connect a Silo profile to your Simkl account. Silo can then
 import watched history and resume points, send your watched changes, and
 report what you're playing.
 
+New to Simkl? Start with [Track everything you watch with Simkl](/simkl).
+
 You set this up in the web app. History and progress it imports appear in
 every Silo app signed in to the same profile.
 

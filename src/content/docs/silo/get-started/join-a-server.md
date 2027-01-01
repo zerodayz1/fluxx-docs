@@ -14,9 +14,9 @@ You need your Fluxx login. If you haven't used it yet, start with
 
 ### In a browser
 
-1. Open [silo.fluxx.stream](https://silo.fluxx.stream).
-2. Select **Sign in with Fluxx** and sign in on the Fluxx page it
-   opens.
+1. Open [silo.fluxx.stream](https://silo.fluxx.stream). If you see **Sign in with
+   Fluxx**, select it.
+2. Sign in on the Fluxx page that opens.
 3. On **Who's watching?**, choose your profile and enter its PIN if asked.
 
 ### On a phone or tablet

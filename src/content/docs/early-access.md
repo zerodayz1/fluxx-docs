@@ -8,8 +8,7 @@ Thanks for helping. You're one of the first people to sign in to Silo with the n
 Fluxx login, before we move everyone. We're looking for two things: what doesn't work,
 and what isn't clear in these guides.
 
-**Start only when we've told you your login is ready.** Until then, the Fluxx page won't
-let you in to Silo.
+Your login is ready. There's nothing to sign up for.
 
 ## What changes for you
 
@@ -26,7 +25,8 @@ let you in to Silo.
 Follow the guide each time, even if you know the way. If you have to guess, that's what
 we want to hear about.
 
-1. [Sign in on a computer](/sign-in) in a browser.
+1. [Sign in on a computer](/sign-in) in a browser. Check that your
+   [Emby history](/moving-from-emby) is there.
 2. [Sign in on a phone or tablet](/connect-and-watch#on-a-phone-or-tablet).
 3. [Sign in on a TV](/tv-sign-in), once with your phone nearby and once with the code.
 4. Play something on each one. Stop, and carry on from the same place on another device.

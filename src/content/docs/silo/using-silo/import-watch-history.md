@@ -13,7 +13,7 @@ titles it can match to its own libraries. Each import is a one-time copy.
 
 :::note[Coming from RichFlix on Emby?]
 You don't need this page. We copy your RichFlix Emby history to Silo every
-night. If something is missing after a day, [ask us](/help#contact-fluxx-support).
+night. See [Moving from Emby](/moving-from-emby).
 :::
 
 ## Connect the source

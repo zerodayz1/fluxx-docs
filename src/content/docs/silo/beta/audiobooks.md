@@ -25,6 +25,8 @@ This feature is in Beta and may change or be removed in a future release.
 Open an audiobook library and select a book. The detail page shows the
 author and narrator, which helps when a library has more than one recording.
 
+To use a separate app such as AudioBooth, see [Use an audiobook app](/audiobook-app).
+
 ## In the web app
 
 1. Select the book's play button, or **Resume** if you have started it.

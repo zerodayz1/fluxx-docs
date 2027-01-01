@@ -7,7 +7,7 @@ export const sidebar = [
   group("Your Fluxx login", ["forgot-password", "sign-in-security"], false),
   group("Watch", ["watch-movies-and-series", "subtitles", "missing-subtitles", "tv-remote", "downloads", "watch-together"]),
   group("Find and organize", ["home-and-calendar", "find-something", "saved-titles", "collections", "requests"]),
-  group("Books", ["listen-to-audiobooks", "ebooks"]),
+  group("Books", ["listen-to-audiobooks", "audiobook-app", "audiobook-api-key", "ebooks"]),
   group("Profiles and settings", ["accounts", "profiles", "preferences", "notification-inbox", "your-data"]),
   group("Watch history", ["watch-history", "import-watch-history", "watch-sync"]),
   group("Help", ["help", "playback-problems", "issues"], false),

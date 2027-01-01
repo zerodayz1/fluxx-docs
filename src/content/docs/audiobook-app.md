@@ -1,0 +1,61 @@
+---
+title: Use an audiobook app on iPhone and iPad
+description: Sign in to AudioBooth with your Fluxx login.
+keywords: ["AudioBooth", "audiobook app", "books.fluxx.stream", "download audiobooks", "iPhone audiobooks", "offline", "OIDC", "SSO"]
+questions: ["How do I connect AudioBooth?", "Can I download audiobooks on my iPhone?", "What's the server address for audiobooks?", "Why did my audiobook app stop working?"]
+---
+
+You can [listen in Silo](/listen-to-audiobooks) without any of this. A separate
+audiobook app is worth it if you listen a lot, or want to download books to an iPhone
+or iPad, which Silo can't do yet.
+
+We support **AudioBooth**, which is in the App Store. You need an active RichFlix
+service. On Android, [listen in Silo](/listen-to-audiobooks): its app can already
+download books.
+
+## Sign in to AudioBooth
+
+1. Open AudioBooth and add a server with this address: `https://books.fluxx.stream`
+2. Under **Authentication Method**, choose **OIDC (SSO)**, then select **Login with
+   SSO**. Ignore the note about redirect URIs: that's already done.
+
+   ![AudioBooth's Server screen with the address books.fluxx.stream, OIDC (SSO) chosen and a Login with SSO button.](../../assets/screenshots/audiobooth-sso.webp)
+
+3. Your iPhone asks whether AudioBooth may use `dashboard.richflix.club` to sign in.
+   Select **Continue**.
+
+   ![The iPhone message: AudioBooth wants to use dashboard.richflix.club to sign in, with Cancel and Continue.](../../assets/screenshots/audiobooth-continue.webp)
+
+4. Sign in, if you're asked to.
+5. Select **Connect**.
+
+   ![The page Connect AudioBooth?, with a Connect button and the email address you're signed in with.](../../assets/screenshots/audiobook-connect.webp)
+
+You're back in AudioBooth, and your audiobooks appear.
+
+## Good to know
+
+- Your place in each book is kept on our server, so you can stop in one app and carry
+  on in another, or in Silo.
+- You can be signed in on five devices. Signing in on a sixth signs out the oldest.
+
+## Sign out a lost phone
+
+1. Sign in to the [dashboard](https://dashboard.richflix.club/clientarea.php) and open
+   your **RichFlix** service.
+2. Under **Audiobook apps**, select **Sign out all apps**.
+
+This signs out every audiobook app on all your devices. Silo itself isn't affected.
+
+## If it doesn't work
+
+- **The app asks for a username and password:** check the address. It must be
+  `https://books.fluxx.stream`, with nothing after it.
+- **"Start again in the app":** the sign-in page was open too long or was opened
+  on its own. Close it and sign in from the app again.
+- **It worked before and now it doesn't:** you may have signed out all apps, or your
+  service isn't active. Once it's active, sign in from the app again.
+- **We can't find your Silo account, or you're still stuck:**
+  [contact Fluxx support](/help#contact-fluxx-support).
+
+Using a different app? See [Audiobook apps with an API key](/audiobook-api-key).

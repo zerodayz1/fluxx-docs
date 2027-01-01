@@ -5,8 +5,8 @@ keywords: ["API key", "Audiobookshelf API", "advanced", "third-party audiobook a
 questions: ["Where do I get an API key?", "Can I use a different audiobook app?", "My API key is invalid"]
 ---
 
-Most people don't need this. AudioBooth
-[signs in with your Fluxx login](/audiobook-app).
+Most people don't need this. AudioBooth and Audiobookshelf
+[sign in with your Fluxx login](/audiobook-app).
 
 This is for other apps that work with Audiobookshelf servers and can sign in with an
 API key. We don't test them and can't help with problems inside the app.

@@ -1,21 +1,24 @@
 ---
-title: Use an audiobook app on iPhone and iPad
-description: Sign in to AudioBooth with your Fluxx login.
-keywords: ["AudioBooth", "audiobook app", "books.fluxx.stream", "download audiobooks", "iPhone audiobooks", "offline", "OIDC", "SSO"]
-questions: ["How do I connect AudioBooth?", "Can I download audiobooks on my iPhone?", "What's the server address for audiobooks?", "Why did my audiobook app stop working?"]
+title: Use an audiobook app
+description: Get AudioBooth or Audiobookshelf and sign in with your Fluxx login.
+keywords: ["AudioBooth", "Audiobookshelf", "audiobook app", "books.fluxx.stream", "download audiobooks", "iPhone audiobooks", "offline", "OIDC", "SSO"]
+questions: ["How do I connect AudioBooth?", "How do I connect Audiobookshelf?", "Can I download audiobooks on my iPhone?", "What's the server address for audiobooks?", "Why did my audiobook app stop working?"]
 ---
 
 You can [listen in Silo](/listen-to-audiobooks) without any of this. A separate
 audiobook app is worth it if you listen a lot, or want to download books to an iPhone
 or iPad, which Silo can't do yet.
 
-We support **AudioBooth**, which is in the App Store. You need an active RichFlix
-service. On Android, [listen in Silo](/listen-to-audiobooks): its app can already
-download books.
+You need an active RichFlix service.
 
-## Sign in to AudioBooth
+| Your device | App |
+| --- | --- |
+| iPhone and iPad | [AudioBooth on the App Store](https://apps.apple.com/app/id6753017503) |
+| Android phone and tablet | [Audiobookshelf on Google Play](https://play.google.com/store/apps/details?id=com.audiobookshelf.app) |
 
-1. Open AudioBooth and add a server with this address: `https://books.fluxx.stream`
+## AudioBooth on iPhone and iPad
+
+1. Install [AudioBooth](https://apps.apple.com/app/id6753017503), open it, and add a server with this address: `https://books.fluxx.stream`
 2. Under **Authentication Method**, choose **OIDC (SSO)**, then select **Login with
    SSO**. Ignore the note about redirect URIs: that's already done.
 
@@ -33,13 +36,26 @@ download books.
 
 You're back in AudioBooth, and your audiobooks appear.
 
+## Audiobookshelf on Android
+
+:::note
+We haven't tried these steps on a real Android device yet. If something looks different,
+[tell us](/help#contact-fluxx-support).
+:::
+
+1. Install
+   [Audiobookshelf](https://play.google.com/store/apps/details?id=com.audiobookshelf.app),
+   open it, and enter this server address: `https://books.fluxx.stream`
+2. Select **Sign in with Fluxx**.
+3. Sign in, if you're asked to, then select **Connect**.
+
 ## Good to know
 
 - Your place in each book is kept on our server, so you can stop in one app and carry
   on in another, or in Silo.
 - You can be signed in on five devices. Signing in on a sixth signs out the oldest.
 
-## Sign in again
+## Sign in again on AudioBooth
 
 If AudioBooth stops loading your books, it may need you to sign in again. You don't have
 to remove anything.
@@ -70,7 +86,7 @@ This signs out every audiobook app on all your devices. Silo itself isn't affect
   `https://books.fluxx.stream`, with nothing after it.
 - **"Start again in the app":** the sign-in page was open too long or was opened
   on its own. Close it and sign in from the app again.
-- **It worked before and now it doesn't:** [sign in again](#sign-in-again).
+- **It worked before and now it doesn't:** [sign in again](#sign-in-again-on-audiobooth).
 - **We can't find your Silo account, or you're still stuck:**
   [contact Fluxx support](/help#contact-fluxx-support).
 

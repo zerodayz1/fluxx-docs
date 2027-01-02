@@ -1,8 +1,8 @@
 ---
 slug: choose-an-app
 upstream: get-started/choose-an-app.md
-keywords: ["download app", "iPhone app", "Android app", "Apple TV app", "Google TV", "Roku TV", "Roku Streaming Stick", "sideload Roku", "TestFlight", "APK"]
-questions: ["My friend invited me to their server, what do I download?", "How do I get Silo on my Apple TV?", "Will Silo work on an older Roku?", "How do I install it on Android without the Play Store?", "Why does Android say signing certificate mismatch?"]
+keywords: ["download app", "iPhone app", "Android app", "Apple TV app", "Google TV", "Roku TV", "Roku Streaming Stick", "sideload Roku", "TestFlight", "APK", "Samsung TV", "LG TV", "webOS", "Tizen"]
+questions: ["Is there a Silo app for Samsung or LG TVs?", "My friend invited me to their server, what do I download?", "How do I get Silo on my Apple TV?", "Will Silo work on an older Roku?", "How do I install it on Android without the Play Store?", "Why does Android say signing certificate mismatch?"]
 title: Choose an app
 description: Pick a Silo app for your screen, then connect to your server.
 ---
@@ -139,6 +139,14 @@ You can sideload `silo-roku-latest-beta.zip` from the
 onto a Roku in Developer Mode. The
 [sideloading guide](https://github.com/Silo-Server/silo-roku/blob/main/docs/sideloading.md)
 in the Roku repository has the steps.
+
+## Samsung and LG TVs
+
+Silo doesn't have an app for Samsung or LG TVs yet. Plug a streaming device into the TV and use
+the app on that: an Apple TV, an Android TV or Google TV box or stick, or a Roku.
+
+Not sure what would suit your TV? [Ask us](/help#contact-fluxx-support) before you buy
+anything.
 
 ## Next step
 

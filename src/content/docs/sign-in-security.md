@@ -14,6 +14,12 @@ You manage your login in your [Fluxx account settings](https://id.fluxx.stream/i
 2. Change your password there and save it.
 
 The new password works for Silo, the dashboard, and Library Manager.
+
+:::note[For now, this is your Silo password only]
+The dashboard and Library Manager haven't moved to the Fluxx login yet. Until we tell you they
+have, they keep the password they have today.
+:::
+
 Apps and TVs that are already signed in stay signed in. To sign one out, see
 [Accounts and signed-in devices](/accounts#see-where-youre-signed-in).
 

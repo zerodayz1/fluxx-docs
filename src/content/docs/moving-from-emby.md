@@ -41,6 +41,12 @@ disagree about a title, the one you watched last wins.
 - **Who watched what.** Emby kept one history for your whole household, so it all goes to
   your main Silo profile. New [profiles](/profiles) start fresh.
 
+## Samsung or LG TV?
+
+Silo doesn't have an app for these yet, so you'll need a streaming device plugged into the TV.
+See [Samsung and LG TVs](/choose-an-app#samsung-and-lg-tvs), and message us if you'd like help
+choosing.
+
 ## How to switch
 
 1. Finish what you're watching on Emby tonight.

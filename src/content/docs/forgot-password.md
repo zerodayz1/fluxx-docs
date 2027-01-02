@@ -16,6 +16,11 @@ questions: ["Why didn't I get a password reset email?", "How long does the reset
 
 The new password works for Silo, the dashboard, and Library Manager.
 
+:::note[For now, this is your Silo password only]
+The dashboard and Library Manager haven't moved to the Fluxx login yet. Until we tell you they
+have, they keep the password they have today.
+:::
+
 ## If the email doesn't arrive
 
 - Look in your spam or junk folder.

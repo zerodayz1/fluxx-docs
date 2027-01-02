@@ -111,6 +111,10 @@ the account's sign-in email.
 Your server may only offer the daily digest. Child profiles can't receive
 email notifications.
 
+Each email address works for one profile only. If Silo won't accept yours,
+another profile or account probably has it. Switch to that one and select
+**Remove** next to the address. Turning its emails off isn't enough.
+
 To stop a profile's notification emails, open **Unsubscribe** at the bottom
 of one of them, then select **Unsubscribe** on the confirmation page. Opening
 the page leaves your preferences unchanged. You don't need to sign in to
@@ -125,9 +129,14 @@ if you used another option.
 
 ### Discord direct messages
 
+[Join our Discord](/join-discord) first. Silo's bot is there, and it can only
+message people who share a server with it.
+
 Switch to your account's primary profile, entering its PIN if asked, then
-select **Link Discord** and authorize the connection. Your Discord account
-must share a Discord server with the Silo bot.
+select **Link Discord** and authorize the connection.
+
+If no messages arrive, check that Discord lets members of our server send you
+direct messages.
 
 The link covers every profile on your Silo account, so only the primary
 profile can turn Discord delivery on or off, change its **Frequency**, or

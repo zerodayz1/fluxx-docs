@@ -47,7 +47,8 @@ disagree about a title, the one you watched last wins.
 2. Tomorrow, [sign in to Silo](/sign-in) and look at **Continue Watching**. The copy runs
    at about 02:30 UTC and takes around 15 minutes.
 3. Open a series you know. Check that the next episode is the one you expect.
-4. [Set up your TV](/tv-sign-in) and your [family's profiles](/profiles).
+4. [Set up your phone](/connect-and-watch), then [let it set up your TV](/tv-sign-in). Add
+   your [family's profiles](/profiles).
 5. Use Silo from then on. Leave the Emby app installed for a week if you like, in case you
    need it.
 

@@ -142,7 +142,7 @@ in the Roku repository has the steps.
 
 ## Next step
 
-- On a computer, phone, or tablet: [Connect and start watching](/connect-and-watch).
+- On a computer, phone, or tablet: [Set up your phone and start watching](/connect-and-watch).
 - On a TV: [Sign in on your TV](/tv-sign-in).
 
 ## Other apps
